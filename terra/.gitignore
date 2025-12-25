@@ -1,0 +1,21 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+.terraform.lock.hcl
+
+# Built artifacts
+lambda.zip
+
+# AWS Credentials - NEVER COMMIT
+aws_user_access_keys
+*.pem
+*.key
+
+# Environment
+.env
+
+# Infrastructure outputs (timestamped backups - keep main file for reference)
+.infrastructure-outputs-*.json
